@@ -1,0 +1,66 @@
+.doctor-container {
+  width: 90%;
+  max-width: 700px;
+  margin: auto;
+  text-align: center;
+  padding-top: 20px;
+}
+
+.doctor-title {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.slot-btn, .logout-btn {
+  padding: 10px 18px;
+  margin: 10px;
+  border: none;
+  cursor: pointer;
+  background: #007bff;
+  color: white;
+  border-radius: 5px;
+}
+
+.logout-btn {
+  background: #dc3545;
+}
+
+.sub-title {
+  margin-top: 25px;
+  font-size: 22px;
+  text-align: left;
+}
+
+.appointment-list {
+  margin-top: 15px;
+}
+
+.appointment-card {
+  background: #f4f4f4;
+  padding: 15px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  text-align: left;
+}
+
+.btn-group {
+  margin-top: 10px;
+}
+
+.accept-btn, .reject-btn {
+  padding: 8px 15px;
+  border: none;
+  cursor: pointer;
+  margin-right: 10px;
+  border-radius: 5px;
+}
+
+.accept-btn {
+  background: #28a745;
+  color: white;
+}
+
+.reject-btn {
+  background: #dc3545;
+  color: white;
+}

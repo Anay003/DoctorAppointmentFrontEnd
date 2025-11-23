@@ -1,0 +1,27 @@
+.landing-container {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.landing-title {
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.button-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 250px;
+  margin: auto;
+}
+
+.btn {
+  padding: 12px;
+  font-size: 16px;
+  background: black;
+  color: white;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}

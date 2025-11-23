@@ -1,0 +1,32 @@
+.admin-login-container {
+  width: 320px;
+  background: #f3f3f3;
+  padding: 20px;
+  margin: 60px auto;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.admin-title {
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.admin-input {
+  width: 100%;
+  margin-top: 12px;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.admin-btn {
+  width: 100%;
+  margin-top: 18px;
+  padding: 12px;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}

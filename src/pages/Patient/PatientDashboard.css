@@ -1,0 +1,28 @@
+.patient-container {
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.title {
+    text-align: center;
+}
+
+.doctor-list, .slot-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.doctor-card, .slot-card {
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 10px;
+    width: 200px;
+}
+
+button {
+    margin-top: 5px;
+    padding: 5px 10px;
+    cursor: pointer;
+}

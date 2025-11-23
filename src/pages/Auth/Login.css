@@ -1,0 +1,25 @@
+container{
+    width: "350px";
+    margin: "60px auto";
+    padding: "20px";
+    border-radius: "10px";
+    border: "1px solid #ddd";
+    text-align: "center";
+    font-family: "Arial";
+  };
+  input{
+    width: "100%";
+    padding: "10px";
+    margin-bottom: "12px";
+    border-radius: "5px";
+    border: "1px solid #ccc";
+  };
+  btn{
+    width: "100%";
+    padding: "10px";
+    background-color: "#007bff";
+    border: "none";
+    border-radius: "5px";
+    color: "white";
+    cursor: "pointer";
+  };
